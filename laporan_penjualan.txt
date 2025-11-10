@@ -1,0 +1,11 @@
+=== LAPORAN PENJUALAN ===
+Waktu Laporan: 10-11-2025 16:31:19
+
+Teh Botol | Jumlah: 10 | Harga: Rp5000 | Total: Rp50000
+Roti | Jumlah: 5 | Harga: Rp8000 | Total: Rp40000
+Kopi | Jumlah: 8 | Harga: Rp7000 | Total: Rp56000
+Air Mineral | Jumlah: 12 | Harga: Rp3000 | Total: Rp36000
+
+----------------------------------
+Total Penjualan Keseluruhan: Rp182000
+==================================
